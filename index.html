@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Metalcore Nation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <audio id="bg-music" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+ <button id="play-btn">▶ Reproducir música</button>
+    <p id="mensaje"></p>
+    <script>
+  const btn = document.getElementById("play-btn");
+  const audio = document.getElementById("bg-music");
+const mensaje = document.getElementById("mensaje");
+
+  btn.addEventListener("click", () => {
+     if (audio.paused) {
+      audio.play().then(() => {
+        mensaje.textContent = "🎵 Estás escuchando: masterpiece de MOTIONLESS IN WHITE";
+        btn.textContent = "⏸ Pausar música";
+      });
+    } else {
+      audio.pause();
+      mensaje.textContent = "⏸ Música en pausa";
+      btn.textContent = "▶ Reproducir música";
+    }
+  });
+
+  audio.addEventListener("ended", () => {
+    mensaje.textContent = " Canción terminada";
+    btn.textContent = "▶ Reproducir música";
+  });
+
+
+</script>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#inicio">INICIO</a></li>
+        <li><a href="#historia">HISTORIA</a></li>
+        <li><a href="#bandas-recomendadas">BANDAS</a></li>
+        <li><a href="#top-canciones">TOP CANCIONES</a></li>
+      </ul>
+    </nav>
+     
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <h1>¡BIENVENIDO A METALCORE NATION!</h1>
+      <p>Riffs pesados, breakdowns brutales y una comunidad que vive la música con intensidad.</p>
+    </section>
+
+    <section id="historia">
+      <h2>📖 Historia del Metalcore</h2>
+      <p>El metalcore surgió a finales de los 80 como una fusión del hardcore punk y el heavy metal, inicialmente con influencias del crossover thrash 
+          y el beatdown hardcore. Las bandas de la década de 1990 desarrollaron el sonido clásico, que se caracteriza por el uso de breakdowns 
+          (secciones rítmicas lentas y pesadas), y el género alcanzó popularidad comercial a 
+          principios de la década de 2000. El metalcore melódico, una variante más enfocada en la melodía, también se popularizó en esta época
+        Orígenes y evolución
+Principios (finales de los 80): El género se gestó en el mundo del underground, a través de bandas de hardcore que incorporaron elementos más complejos y pesados del metal.
+Crossover Thrash: Fue una influencia clave, fusionando elementos de hardcore punk y thrash metal. Bandas como S.O.D. son consideradas pioneras en este estilo.
+Beatdown Hardcore: Un subgénero del hardcore que se caracterizó por su sonido más agresivo y ralentizado, que también aportó elementos al metalcore inicial.
+Desarrollo (años 90): La década de 1990 consolidó el metalcore con la aparición de bandas que sentaron las bases del género.
+Sonido clásico: Se definieron elementos como los breakdowns, riffs rápidos y voces guturales.
+Bandas pioneras: Bandas como Integrity, Earth Crisis y Converge son consideradas fundamentales para la evolución del género.
+Popularización (principios de los 2000): El metalcore explotó comercialmente, y se diversificó en varios subgéneros.
+Metalcore Melódico: Una rama que integró más melodías y voces limpias, ganando gran popularidad.
+Popularidad masiva: Bandas como Killswitch Engage, Atreyu, y Bullet For My Valentine lograron un gran éxito comercial y alcanzaron las listas de éxitos.
+Actualidad: El metalcore sigue siendo un género influyente y ha dado lugar a otros subgéneros como el deathcore, el electronicore y el mathcore. 
+        </p>
+    </section>
+
+    <section id="bandas-recomendadas">
+      <h2> Bandas Recomendadas</h2>
+      <div class="bandas-grid">
+        <div class="banda-card">
+          <img src="metal1.jpeg" alt="Parkway Drive" />
+          <h3>Parkway Drive</h3>
+          <a href="https://www.youtube.com/@Parkwaydriveofficial" target="_blank">Canal de YouTube</a>
+        </div>
+        <div class="banda-card">
+          <img src="metal2.jpeg" alt="Architects" />
+          <h3>Architects</h3>
+          <a href="https://www.youtube.com/channel/UCdp-kaIi7YO2WmNQ-LafmpA" target="_blank">Canal de YouTube</a>
+        </div>
+        <div class="banda-card">
+          <img src="metal3.jpg" alt="August Burns Red" />
+          <h3>August Burns Red</h3>
+          <a href="https://www.youtube.com/channel/UCbg_n0hovTYuCWuOcLvvvlg" target="_blank">Canal de YouTube</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="top-canciones">
+      <h2> Top Canciones</h2>
+      <ol class="canciones-lista">
+        <li><strong>Parkway Drive</strong> – <a href="https://www.youtube.com/watch?v=5ItHNdrPEh0" target="_blank">Vice Grip (YouTube)</a></li>
+        <li><strong>Architects</strong> – <a href="https://www.youtube.com/watch?v=9d8Sz6zS9gI" target="_blank">Doomsday (YouTube)</a></li>
+        <li><strong>August Burns Red</strong> – <a href="https://www.youtube.com/watch?v=0ZE1zZ0A2l0" target="_blank">Invisible Enemy (YouTube)</a></li>
+        <li><strong>As I Lay Dying</strong> – <a href="https://www.youtube.com/watch?v=7GXiYJ3Zf1M" target="_blank">Forever (YouTube)</a></li>
+        <li><strong>Motionless In White</strong> – <a href="https://www.youtube.com/watch?v=5ItHNdrPEh0" target="_blank">Voices (YouTube)</a></li>
+      </ol>
+      <p>🎧 También puedes escuchar playlists completas en <a href="https://open.spotify.com/playlist/1yGbCegt2SIdyslpQq9zgp" target="_blank">Spotify Metalcore Songs</a> o en <a href="https://www.youtube.com/playlist?list=PL3QJxphXG1iCzpP9KcZU8EG5Z8O3HNb6X" target="_blank">YouTube Metalcore Playlist</a>.</p>
+    </section>
+      
+      <section id="galeria">
+  <h2> Galería de Conciertos</h2>
+  <div class="galeria-grid">
+    <div class="galeria-item">
+      <img src="gal1.jpeg" alt="Concierto Parkway Drive">
+    </div>
+    <div class="galeria-item">
+      <img src="gal2.jpeg" alt="Architects en vivo">
+    </div>
+    <div class="galeria-item">
+      <img src="gal3.jpeg" alt="August Burns Red show">
+    </div>
+    <div class="galeria-item">
+      <img src="gal4.jpeg" alt="Motionless In White concierto">
+    </div>
+  </div>
+</section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Metalcore Nation. Todos los derechos reservados creado por (jhon anderson vasquez).</p>
+  </footer>
+    <script src="script.js"></script>
+</body>
+</html>
